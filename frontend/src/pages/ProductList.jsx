@@ -77,7 +77,7 @@ export default function ProductList(){
                         <tr key={p.id}>
                             <td>{p.name}</td>
                             <td>{p.description}</td>
-                            <td>{p.price}</td>
+                            <td>₹{p.price}</td>
                             <td>{p.category.name}</td>
                             {isAdmin && (
                                 <td>
