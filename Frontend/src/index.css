@@ -85,10 +85,9 @@ a:hover {
  padding: 10px;
  border-radius: 20px;
  text-decoration: none;
- transition: hsla(86,75%,55%,0.4723) 0.2s ease;
 }
 .navbar a:hover{
- background-color: hsla(86,75%,55%,0.4723);
+color: hsla(248, 75%, 55%, 0.472);
 }
 
 /* Buttons */
