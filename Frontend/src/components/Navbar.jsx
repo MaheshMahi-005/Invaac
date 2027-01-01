@@ -13,7 +13,7 @@ export default function Navbar(){
             <span className='brand'>Invaac</span>
             <div className='nav-links'>
                 <Link to='/'>Home</Link>
-                {isAdmin && <Link to='/categories'>Categories</Link>}
+                {<Link to='/categories'>Categories</Link>}
                 {isAdmin && <Link to='/add-product'>Add Product</Link>}
             </div>
             <div className='nav-auth'>
